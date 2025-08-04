@@ -30,6 +30,5 @@ Git | Docker (basic) | CI/CD | Testing | Scrum | Agile | Clean Code
 - 🔗 LinkedIn: [linkedin.com/in/jedabero](https://linkedin.com/in/jedabero)
 - 💻 GitHub: [github.com/jedabero](https://github.com/jedabero)
 
----
 
 _Always eager to connect with developers, collaborators, and companies building great things._
